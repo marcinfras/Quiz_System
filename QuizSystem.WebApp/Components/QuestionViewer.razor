@@ -1,0 +1,8 @@
+@using QuizSystem.Core.Entities
+
+<h4>@Question.Text</h4>
+
+@code {
+    [Parameter]
+    public required Question Question { get; set; }
+}

@@ -1,0 +1,34 @@
+@page
+@model QuizSystem.WebApp.Pages.SolveQuizModel
+@{
+    ViewData["Title"] = "Rozwiązywanie";
+}
+
+<h2>@Model.Quiz!.Title</h2>
+
+<form method="post">
+    @foreach (var q in Model.Quiz!.Questions)
+    {
+        <component type="typeof(QuizSystem.WebApp.Components.QuestionViewer)"
+                   render-mode="Static"
+                   param-Question="q" />
+                   <p>Test p</p>
+
+        @foreach (var a in q.Answers)
+        {
+                <label style="display:block; margin-left:10px;">
+                    <input type="radio" name="q_@q.Id" value="@a.Id" />
+                @a.Text
+                </label>
+        }
+
+        <hr />
+    }
+
+<button type="submit">Sprawdź wynik</button>
+</form>
+
+@if (Model.Score is not null)
+{
+        <h3>Wynik: @Model.Score / @Model.Total</h3>
+}

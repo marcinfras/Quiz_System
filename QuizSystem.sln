@@ -1,0 +1,48 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QuizSystem.Core", "QuizSystem.Core\QuizSystem.Core.csproj", "{B797C27E-C2E4-4DEC-B378-DC76A7377C97}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QuizSystem.Data", "QuizSystem.Data\QuizSystem.Data.csproj", "{2924D4DB-9FF9-4FC1-91A7-4237672F684B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QuizSystem.ConsoleApp", "QuizSystem.ConsoleApp\QuizSystem.ConsoleApp.csproj", "{770F6531-D312-47B6-AD97-F8116DF506A4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QuizSystem.WpfApp", "QuizSystem.WpfApp\QuizSystem.WpfApp.csproj", "{5C5D6A49-73F3-4F1E-AB45-105534BE714B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QuizSystem.WebApp", "QuizSystem.WebApp\QuizSystem.WebApp.csproj", "{575198AC-EAF8-49C7-82E5-5CC2236F83EC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B797C27E-C2E4-4DEC-B378-DC76A7377C97}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B797C27E-C2E4-4DEC-B378-DC76A7377C97}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B797C27E-C2E4-4DEC-B378-DC76A7377C97}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B797C27E-C2E4-4DEC-B378-DC76A7377C97}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2924D4DB-9FF9-4FC1-91A7-4237672F684B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2924D4DB-9FF9-4FC1-91A7-4237672F684B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2924D4DB-9FF9-4FC1-91A7-4237672F684B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2924D4DB-9FF9-4FC1-91A7-4237672F684B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{770F6531-D312-47B6-AD97-F8116DF506A4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{770F6531-D312-47B6-AD97-F8116DF506A4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{770F6531-D312-47B6-AD97-F8116DF506A4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{770F6531-D312-47B6-AD97-F8116DF506A4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5C5D6A49-73F3-4F1E-AB45-105534BE714B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5C5D6A49-73F3-4F1E-AB45-105534BE714B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5C5D6A49-73F3-4F1E-AB45-105534BE714B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5C5D6A49-73F3-4F1E-AB45-105534BE714B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{575198AC-EAF8-49C7-82E5-5CC2236F83EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{575198AC-EAF8-49C7-82E5-5CC2236F83EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{575198AC-EAF8-49C7-82E5-5CC2236F83EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{575198AC-EAF8-49C7-82E5-5CC2236F83EC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C0503F4B-4C89-4620-A0AD-24E8C0A45ED4}
+	EndGlobalSection
+EndGlobal

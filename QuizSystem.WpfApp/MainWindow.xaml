@@ -1,0 +1,17 @@
+<Window x:Class="QuizSystem.WpfApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="QuizSystem (WPF)" Height="350" Width="520">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Quizy (podgląd)" FontSize="18" FontWeight="Bold"/>
+
+        <ListBox Grid.Row="1"
+                 ItemsSource="{Binding Quizzes}"
+                 DisplayMemberPath="Title"/>
+    </Grid>
+</Window>
